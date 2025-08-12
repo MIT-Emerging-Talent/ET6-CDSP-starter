@@ -1,53 +1,76 @@
-<!--
-    this template is for inspiration, feel free to change it however you like!
+# Communication General Overview
 
-    Careful! be sure to protect your privacy when filling out this document
-        everything you write here will be public
-        so share only what you are comfortable sharing online
-        you can share the rest in confidence with you group by another channel
--->
+## Purpose & Direction
 
-# Communication
+This initial communication framework sets the tone for our teamwork. Our goal is
+ to launch strong, align early, and build momentum as we approach our first
+ milestone. Through clearly defined communication protocols and a shared
+ understanding of availability, we ensure that every team member is empowered
+ to contribute meaningfully.
 
 ---
 
-## Communication Schedule
+## 📅 Weekly Availability Overview
 
-| Day    | How | The topic of discussion |
-| :----: | :-: | ----------------------: |
-|        |     |                         |
+Understanding when each team member is available helps us schedule meetings and
+ allocate responsibilities more effectively. Below is our weekly availability
+ matrix – designed with respect to time zones and work-life balance.
+
+<!-- markdownlint-disable MD013 -->
+| Name        | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday | Sunday | Hours per Day |
+| ----------- | ------ | ------- | --------- | -------- | ------ | -------- | ------ | ------------- |
+| **Karim**   | ✅     | ✅      | ✅        | ✅       | ✅     | ✅       | ✅     | 3–5 hours     |
+| **Jola**    | ✅     | ✅      | ✅        | ✅       | ❌     | ✅       | ✅     | 3–5 hours     |
+| **Robel**   | ✅     | ✅      | ✅        | ✅       | ✅     | ✅       | ✅     | 6–8 hours     |
+| **Omer**    | ❌     | ✅      | ✅        | ✅       | ✅     | ✅       | ❌     | 3–5 hours     |
+| **Omnia**   | ✅     | ✅      | ✅        | ✅       | ✅     | ✅       | ✅     | 3–4 hours     |
+| **Muqadsa** | ✅     | ❌      | ✅        | ✅       | ❌     | ✅       | ✅     | 3–4 hours     |
+<!-- markdownlint-enable MD013 -->
+
+---
 
 ## Communication Channels
 
-How often we will get in touch on each channel, and what we will discuss there:
+Effective communication is the heartbeat of this project. Below are the platforms
+ and how we'll use them:
 
-- **Issues**:
-- **Pull Requests**:
-- **Slack/Discord**:
-- **Video Calls**:
+- **📌 GitHub Issues**:  
+  For assigning tasks, managing backlogs, writing meeting agendas, and tracking
+   deliverables through the project board.
 
-## Availability
+- **🔃 Pull Requests**:  
+  Used for code review, collaboration, and discussions around technical implementation.
 
-### Availability for calling/messaging
+- **📣 Slack** *(as needed)*:  
+  Our semi-formal space for announcements, milestone updates, and group coordination.
 
-| Day     | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
-|--------|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| _name_ |     |     |     |     |     |     |     |
+- **💬 WhatsApp** *(daily check-ins)*:  
+  A quick channel for real-time coordination, informal updates, and peer support.
 
-### How many hours everyone has per day
+- **🎥 Google Meet** *(weekly or ad hoc)*:  
+  For planning sessions, sprint reviews, retrospectives, and deeper technical or
+   strategic discussions.
+<!-- markdownlint-disable MD049 -->
+> _Let’s maintain clarity, responsiveness, and trust — because communication is
+> what turns effort into execution._
 
-- name: _5h_
-- name: _6h_
-- name: _5h_
-- name: _4h_
-- name: _3h_
+---
 
-## Asking for Help
+### Closing Thought
+<!-- markdownlint-disable MD013 -->
+> #### "The strength of the team is each individual member. The strength of each member is the team." — **Phil Jackson**
+<!-- markdownlint-enable MD013 -->
 
-There's a fine line between confidently learning from your mistakes and
-stubbornly getting nowhere. Here is a general guide for when to ask for help
-based on how long you’ve been stuck on the same problem:
+![Teamwork GIF](https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExM2x5dTZpZzR1b2xhMG9saDJhMTZubGZ5cDh6Y3R3MzJpbnFpbHAwNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/HErxXO3PkYJ7HIBmq4/giphy.gif)
 
-1. _0 → 30 min_: Try on your own
-2. _30 → 60 min_: Ask your group for help
-3. _60+ min_: Tag your coaches in Slack, WhatsApp or GitHub
+***Let’s lead with purpose, communicate with intent, and move as one.***
+
+---
+
+### Review Log for `communication_plan.md`
+
+| Date       | Reviewer      | Notes    |
+|------------|---------------|----------|
+| 2025‑07‑30 | Muqadsa Tahir | Reviewed |
+
+---
