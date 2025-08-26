@@ -89,7 +89,7 @@ Deadline: End of Wednesday
 
 Assignee: Still not assigned to anyone
 
-## Weekly Check-In Summary - 25/07/2025📝
+## Weekly Check-In Summary - 24/07/2025📝
 
 Time: 10:30–11:30 AM ET  
 Attendees: Tibyan, Khusro, Saeed, Hamid
