@@ -7,6 +7,8 @@ run, and verify your analysis from start to finish.
 
 ---
 
+=======
+
 ## Project Overview
 
 The CDSP is a six‐milestone initiative where teams work together to
@@ -26,7 +28,6 @@ Use this template to:
 
 ## Directory Structure
 
-```text
 /
 ├── README.md                   # Project overview and main instructions
 ├── guide.md                    # Detailed guide on using this template
@@ -40,7 +41,7 @@ Use this template to:
 ├── /5_communication_strategy/  # Materials for communicating findings
 └── /6_final_presentation/      # Final presentation materials
 
-```
+'''
 
 Below are some suggestions on how to use the folders/files in this repository,
 but they're just suggestions! Your group should find a system that works for you
